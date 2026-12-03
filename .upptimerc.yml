@@ -1,0 +1,24 @@
+owner: Fisherqwq
+repo: upptime
+
+sites:
+  - name: Check
+    url: https://status.earth.indevs.in
+
+  - name: Cloudflare
+    url: https://www.cloudflare.com
+
+status-website:
+  baseUrl: /upptime
+  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
+  name: Upptime 状态监控
+  introTitle: "**服务实时运行状态**"
+  introMessage: 由 Upptime 自动监测并实时更新。
+  navbar:
+    - title: Status
+      href: /
+    - title: GitHub
+      href: https://github.com/Fisherqwq/upptime
+
+workflowSchedule:
+  uptime: "*/5 * * * *"

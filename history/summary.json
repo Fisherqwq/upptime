@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Check",
+    "url": "https://status.earth.indevs.in",
+    "icon": "https://icons.duckduckgo.com/ip3/status.earth.indevs.in.ico",
+    "slug": "check",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 13346,
+    "timeDay": 13346,
+    "timeWeek": 13346,
+    "timeMonth": 13346,
+    "timeYear": 13346,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Cloudflare",
+    "url": "https://www.cloudflare.com",
+    "icon": "https://icons.duckduckgo.com/ip3/www.cloudflare.com.ico",
+    "slug": "cloudflare",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 201,
+    "timeDay": 201,
+    "timeWeek": 201,
+    "timeMonth": 201,
+    "timeYear": 201,
+    "dailyMinutesDown": {}
+  }
+]
