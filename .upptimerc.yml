@@ -8,6 +8,9 @@ sites:
   - name: Cloudflare
     url: https://www.cloudflare.com
 
+  - name: Cyss
+    url: https://skhcyss.edu.hk
+
 status-website:
   baseUrl: /upptime
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
